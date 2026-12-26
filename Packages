@@ -1,32 +1,64 @@
 Package: com.ayonelnx.terminfoos
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: ayonelnx <aydevix@users.noreply.github.com>
-Installed-Size: 92
+Installed-Size: 108
 Depends: firmware (>= 14.0)
-Filename: debs/com.ayonelnx.terminfoos_1.0.0_iphoneos-arm.deb
-Size: 11430
-MD5sum: 3bda1ac71cadcdcd8fb6bba2bee6d73f
-SHA1: fe821d4278666efb137110e212ebf4e6c9d0740f
-SHA256: 29281342f685f93373be40ee8aeb6a9a0884d917629ce5e1c04264eecd5eb845
+Filename: debs/com.ayonelnx.terminfoos_1.1.0_iphoneos-arm.deb
+Size: 12502
+MD5sum: 403ca4b3605a9c4f1956ac0bfdb6cbd9
+SHA1: b91f06a70aac0d3578edbc89c2c49add0bee114f
+SHA256: d4145a43d157b7581426593443016c69200c562532285018fac9159f740df545
 Section: Tweaks
 Description: Fastfetch-style lock screen widget: Apple logo, device, iOS version, memory, CPU cores, storage, battery and more.
 Author: ayonelnx
 Name: Terminfo OS
 
 Package: com.ayonelnx.terminfoos
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: ayonelnx <aydevix@users.noreply.github.com>
-Installed-Size: 92
+Installed-Size: 108
 Depends: firmware (>= 14.0)
-Filename: debs/com.ayonelnx.terminfoos_1.0.0_iphoneos-arm64.deb
-Size: 11484
-MD5sum: 75b2a5bdf2a2a4ded43bee44c544a930
-SHA1: aeb4a878517a91f935587a91246ada6f84d999f6
-SHA256: 117f7c904793a75a4addc19362497c12bfd768eb0922c217f0264835c03a9aa4
+Filename: debs/com.ayonelnx.terminfoos_1.1.0_iphoneos-arm64.deb
+Size: 12572
+MD5sum: 820479e984c2ff3ab82272ef86b916fa
+SHA1: acf3e92a04dac774f54f844175f6ad55f6fc3fef
+SHA256: 365e5942b54aac3d2c9c5fe41dbbe4f47b73d497b9b4c2f595272e66ceb121bc
 Section: Tweaks
 Description: Fastfetch-style lock screen widget: Apple logo, device, iOS version, memory, CPU cores, storage, battery and more.
 Author: ayonelnx
 Name: Terminfo OS
+
+Package: com.example.hyperlockclock
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Example <example@example.com>
+Installed-Size: 92
+Depends: firmware (>= 14.0)
+Filename: debs/com.example.hyperlockclock_1.2.0_iphoneos-arm64.deb
+Size: 7104
+MD5sum: 65720bcd30bd92153a76e16ce7230d1b
+SHA1: a510818120e013d607ff87361fe74c98d5654b53
+SHA256: 46c54d79ee46bf7d91fe03431a00900bd6e85e92d3dae4b09eee1a90d89eafca
+Section: Tweaks
+Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
+Author: Example <example@example.com>
+Name: HyperLock Clock
+
+Package: com.example.hyperlockclock
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: Example <example@example.com>
+Installed-Size: 92
+Depends: firmware (>= 14.0)
+Filename: debs/com.example.hyperlockclock_1.2.0_iphoneos-arm.deb
+Size: 7034
+MD5sum: 5fb29fb77a6b2ba6aa46a1aed4bcaf4e
+SHA1: e508612452de998cc6c546483cd2498aa4553e0d
+SHA256: 698ca7ad6dc3abd01586c82604ca3a217d6c1b17732f3ad6bb1c5b6574fc954f
+Section: Tweaks
+Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
+Author: Example <example@example.com>
+Name: HyperLock Clock
 

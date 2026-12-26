@@ -3,11 +3,11 @@ Label: Ayplane
 Version: 1.0
 Suite: stable
 Codename: stable
-Date: Sat, 26 Dec 2026 16:38:43 +0000
+Date: Sat, 26 Dec 2026 16:56:40 +0000
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Ayplane — APT repository of jailbreak tweaks
 SHA256:
- 0d0ee947a58eede639f5cf2cfddc79f8f23115b3dce36af23cc4c457a3558ec2 1190 Packages
- bc598dc79a054c9e5f7439af43411d89f6ebbe05f40a3110f912bbdecdd17320 639 Packages.bz2
- 3d2ba11f6b14e1ffc3ce1986a43fd276127baf4737844b37021be783a0fe8f6e 554 Packages.gz
+ 4edd605f2e905bc413ee59a5ebbcfa64ac21e51d74c58edddbd1d1f888b1c18b 2364 Packages
+ 3253314dc671699d504782a04613fa7f4c9b24b135e10a27d88c2b543870b442 998 Packages.bz2
+ f84f8596ed859b6aa47237d7b6af5c3fbfa400fa359e609b5810a8571e89da63 865 Packages.gz
