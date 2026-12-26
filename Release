@@ -1,0 +1,13 @@
+Origin: ayonelnx Tweaks
+Label: ayonelnx Tweaks
+Version: 1.0
+Suite: stable
+Codename: stable
+Date: Sat, 26 Dec 2026 15:03:57 +0000
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: APT repository of ayonelnx jailbreak tweaks
+SHA256:
+ 5eb9d239b742f8bb7ead8261887d6212febaf72cb8251e69ff7ed3ec891b5a81 1172 Packages
+ 3fb4dd7e0cab436f21cd3090b2f22b9933e492d19bc3989e443571db8bbe2697 596 Packages.bz2
+ 87f3084e260de42eb0e6c2ccd6be5d3fd4e3eb131beede26ed1d618bddb26031 520 Packages.gz
