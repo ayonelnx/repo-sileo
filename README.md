@@ -2,7 +2,7 @@
 
 APT-репозиторий для Sileo, собирается автоматически из [`ayonelnx/tweaks`](https://github.com/ayonelnx/tweaks).
 
-> **Источник для Sileo:** `https://ayonelnx.github.io/repo-sileo/`
+> **Источник для Sileo:** `https://ayone.is-a.dev/repo-sileo/`
 
 ## Как это устроено
 
