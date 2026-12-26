@@ -1,0 +1,59 @@
+name: Sync APT repo
+
+# Забирает готовый APT-репозиторий из релиза `apt` репозитория ayonelnx/tweaks
+# и публикует его на GitHub Pages. Никаких секретов и CNAME не нужно:
+# контент публичен, а GITHUB_TOKEN этого репозитория пишет только в него же.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apt-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download latest APT repository
+        run: |
+          if ! curl -fsSL -o apt-repo.zip \
+              https://github.com/ayonelnx/tweaks/releases/download/apt/apt-repo.zip; then
+            echo "Release apt not found yet, nothing to sync."
+            exit 0
+          fi
+
+      - name: Replace repository content
+        run: |
+          find . -mindepth 1 -maxdepth 1 \
+            ! -name '.git' ! -name '.github' ! -name '.nojekyll' \
+            -exec rm -rf {} +
+          unzip -q apt-repo.zip -d .
+          rm -f apt-repo.zip
+          touch .nojekyll
+          # Раз в сутки коммитим дату, чтобы репозиторий считался активным
+          # (иначе GitHub отключает schedule через 60 дней простоя).
+          today="$(date -u +%F)"
+          if [[ "$(cat .last-sync 2>/dev/null || true)" != "$today" ]]; then
+            echo "$today" > .last-sync
+          fi
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "APT repository is up to date."
+            exit 0
+          fi
+          git commit -m "sync: APT repo from ayonelnx/tweaks@apt"
+          git push
