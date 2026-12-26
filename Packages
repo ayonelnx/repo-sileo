@@ -1,30 +1,30 @@
 Package: com.example.hyperlockclock
-Version: 1.0.1
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: Example <example@example.com>
 Installed-Size: 88
 Depends: firmware (>= 14.0)
-Filename: debs/com.example.hyperlockclock_1.0.1_iphoneos-arm64.deb
-Size: 5524
-MD5sum: a3f7410a8632285d98646b4253c7fb9d
-SHA1: d989037aab380d77a8610d100c006a1d689a9139
-SHA256: 0e4510b944b8633fa391cd3be6cdf358595a8d040c30c0376a56fd974e697fe1
+Filename: debs/com.example.hyperlockclock_1.1.0_iphoneos-arm64.deb
+Size: 6152
+MD5sum: 920321730d252246c53b5398f9833bbc
+SHA1: b418e6baac4e8ab668a4a0234953c6cf424ef757
+SHA256: 689790a98f61a37c7f4d92d7fec0dd9923bb0bbfc1112f918159b7a863105723
 Section: Tweaks
 Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
 Author: Example <example@example.com>
 Name: HyperLock Clock
 
 Package: com.example.hyperlockclock
-Version: 1.0.1
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: Example <example@example.com>
 Installed-Size: 88
 Depends: firmware (>= 14.0)
-Filename: debs/com.example.hyperlockclock_1.0.1_iphoneos-arm.deb
-Size: 5452
-MD5sum: b4afa0db419389b7334fba2c395f418c
-SHA1: c0358f5b5811ec7323d80d5f517586fc64a74f1d
-SHA256: e72aee4958910e61055c8333bee4cf4d198486c9d4e000f9d304d2e9eb8009df
+Filename: debs/com.example.hyperlockclock_1.1.0_iphoneos-arm.deb
+Size: 6068
+MD5sum: a01b75b230ea9d385650f8a66c368646
+SHA1: 41d866efd10bd80bc760753e34e759a571c2d26e
+SHA256: eeb60b754b4c48573dc8f43cd965e06aad1538189a90fd80c2cdf4078a6e749d
 Section: Tweaks
 Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
 Author: Example <example@example.com>
