@@ -1,32 +1,32 @@
-Package: com.example.hyperlockclock
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Maintainer: Example <example@example.com>
-Installed-Size: 88
-Depends: firmware (>= 14.0)
-Filename: debs/com.example.hyperlockclock_1.1.0_iphoneos-arm64.deb
-Size: 6152
-MD5sum: 920321730d252246c53b5398f9833bbc
-SHA1: b418e6baac4e8ab668a4a0234953c6cf424ef757
-SHA256: 689790a98f61a37c7f4d92d7fec0dd9923bb0bbfc1112f918159b7a863105723
-Section: Tweaks
-Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
-Author: Example <example@example.com>
-Name: HyperLock Clock
-
-Package: com.example.hyperlockclock
-Version: 1.1.0
+Package: com.ayonelnx.terminfoos
+Version: 1.0.0
 Architecture: iphoneos-arm
-Maintainer: Example <example@example.com>
-Installed-Size: 88
+Maintainer: ayonelnx <aydevix@users.noreply.github.com>
+Installed-Size: 92
 Depends: firmware (>= 14.0)
-Filename: debs/com.example.hyperlockclock_1.1.0_iphoneos-arm.deb
-Size: 6068
-MD5sum: a01b75b230ea9d385650f8a66c368646
-SHA1: 41d866efd10bd80bc760753e34e759a571c2d26e
-SHA256: eeb60b754b4c48573dc8f43cd965e06aad1538189a90fd80c2cdf4078a6e749d
+Filename: debs/com.ayonelnx.terminfoos_1.0.0_iphoneos-arm.deb
+Size: 11430
+MD5sum: 3bda1ac71cadcdcd8fb6bba2bee6d73f
+SHA1: fe821d4278666efb137110e212ebf4e6c9d0740f
+SHA256: 29281342f685f93373be40ee8aeb6a9a0884d917629ce5e1c04264eecd5eb845
 Section: Tweaks
-Description: HyperOS-style lock screen clock: big bold centered Avenir clock with the date underneath.
-Author: Example <example@example.com>
-Name: HyperLock Clock
+Description: Fastfetch-style lock screen widget: Apple logo, device, iOS version, memory, CPU cores, storage, battery and more.
+Author: ayonelnx
+Name: Terminfo OS
+
+Package: com.ayonelnx.terminfoos
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: ayonelnx <aydevix@users.noreply.github.com>
+Installed-Size: 92
+Depends: firmware (>= 14.0)
+Filename: debs/com.ayonelnx.terminfoos_1.0.0_iphoneos-arm64.deb
+Size: 11484
+MD5sum: 75b2a5bdf2a2a4ded43bee44c544a930
+SHA1: aeb4a878517a91f935587a91246ada6f84d999f6
+SHA256: 117f7c904793a75a4addc19362497c12bfd768eb0922c217f0264835c03a9aa4
+Section: Tweaks
+Description: Fastfetch-style lock screen widget: Apple logo, device, iOS version, memory, CPU cores, storage, battery and more.
+Author: ayonelnx
+Name: Terminfo OS
 
