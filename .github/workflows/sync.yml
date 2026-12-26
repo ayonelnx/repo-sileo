@@ -23,20 +23,23 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Download latest APT repository
+        id: dl
         run: |
-          if ! curl -fsSL -o apt-repo.zip \
+          if curl -fsSL -o "$RUNNER_TEMP/apt-repo.zip" \
               https://github.com/ayonelnx/tweaks/releases/download/apt/apt-repo.zip; then
+            echo "found=1" >> "$GITHUB_OUTPUT"
+          else
             echo "Release apt not found yet, nothing to sync."
-            exit 0
+            echo "found=0" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Replace repository content
+        if: steps.dl.outputs.found == '1'
         run: |
           find . -mindepth 1 -maxdepth 1 \
             ! -name '.git' ! -name '.github' ! -name '.nojekyll' \
             -exec rm -rf {} +
-          unzip -q apt-repo.zip -d .
-          rm -f apt-repo.zip
+          unzip -q "$RUNNER_TEMP/apt-repo.zip" -d .
           touch .nojekyll
           # Раз в сутки коммитим дату, чтобы репозиторий считался активным
           # (иначе GitHub отключает schedule через 60 дней простоя).
@@ -46,6 +49,7 @@ jobs:
           fi
 
       - name: Commit and push
+        if: steps.dl.outputs.found == '1'
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
